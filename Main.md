@@ -12,11 +12,11 @@ public override void purchase()
 
 For compatibility, the `CustomShopItem` wraps around both `AbstractRelic` and `AbstractPotion` to provide a standardized class for all shop items. You can use one of these constructors to take advantage of the abstraction while still using a potion or relic class.
 ```
-public CustomShopItem(AbstractRelic relic) {
+public CustomShopItem(AbstractRelic relic) { // there's also a constructor that takes StoreRelic
     this(new StoreRelic(relic, 0, AbstractDungeon.shopScreen));
 }
 
-public CustomShopItem(AbstractPotion potion) {
+public CustomShopItem(AbstractPotion potion) { // there's also a constructor that takes StorePotion
     this(new StorePotion(potion, 0, AbstractDungeon.shopScreen));
 }
 ```
