@@ -38,8 +38,8 @@ The shop grid can now be any number of rows and columns, and can be composed of 
 * `removePage(Page page)`                        - remove the page from the grid
 * `removePage(String pageId)`                    - remove the page from the grid
 
-* `tryAddItem(CustomShopItem item)`                       - tries to add the item to the grid, starting with empty slots, or when full, adding a new row or page if necessary
-* `tryAddItemToCustomPage(String id, CustomShopItem item) - tries to add the item to a custom page on the grid. will not add a new page when full
+* `tryAddItem(CustomShopItem item)`                        - tries to add the item to the grid, starting with empty slots, or when full, adding a new row or page if necessary
+* `tryAddItemToCustomPage(String id, CustomShopItem item)` - tries to add the item to a custom page on the grid. will not add a new page when full
 
 * `isEmpty()`    - true if no items left in the grid
 * `gridWidth()`  - returns grid width (in pixels)
