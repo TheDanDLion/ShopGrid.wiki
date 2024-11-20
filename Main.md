@@ -1,5 +1,22 @@
 The Shop Grid mod provides an API to allow a modder to control the 2x3 grid of potions & relics in the shop. The grid is now expandable to any size, and is paginated to allow any number of items to be shown.
 
+### Install
+
+Subscribe to this mod in the workshop:
+
+Add this to your pom.xml:
+```
+        <dependency>
+            <groupId>shopgrid</groupId>
+            <artifactId>ShopGrid</artifactId>
+            <version>1.0.0</version>
+            <scope>system</scope>
+            <systemPath>${basedir}/../lib/ShopGrid.jar</systemPath>
+        </dependency>
+```
+
+Don't forget to add it as a dependency in `ModTheSpire.json` as well.
+
 ### Custom Shop Item
 
 A `CustomShopItem` abstraction is available to provide a common way to create items for the shop grid. This abstraction is fully compatible with the APIs from the ShopGrid class. The base abstraction should work with no modification, but you can override the `purchase()` function to provide custom logic that runs when the item is successfully purchased.
